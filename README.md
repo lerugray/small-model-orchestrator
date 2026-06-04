@@ -92,5 +92,4 @@ MIT. See [LICENSE](LICENSE). Use it, fork it, build on it.
 
 ---
 
-Built alongside [hammerstein-ai](https://hammerstein.ai), the doctrine-tuned
-assistant this pattern came out of.
+Built alongside the [Hammerstein framework](https://github.com/lerugray/hammerstein) and the doctrine-tuned [Hammerstein-7B](https://github.com/lerugray/hammerstein-model) this pattern came out of. A hosted version runs at [hammerstein.ai](https://hammerstein.ai).
